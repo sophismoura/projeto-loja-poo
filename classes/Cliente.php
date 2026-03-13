@@ -11,8 +11,8 @@ class Cliente {
         return 
         '
         <h4>DADOS DO CLIENTE</h4><hr>
-        <h5>Nome: </h5>' . $this->nome . '
-        <h5>CPF: </h5>' . $this->cpf . '
+        <strong>Nome: </strong>' . $this->nome . '<br>
+        <strong>CPF: </strong>' . $this->cpf . '<br>
         ';
     }
 
