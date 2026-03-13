@@ -10,6 +10,9 @@ if ($_POST) {
     $cliente->nome  = $_POST['nome'];
     $cliente->cpf   = $_POST['cpf'];
     $cliente->email = $_POST['email'];
+    $cliente->idade = $_POST['idade'];
+    $cliente->nascimento = $_POST['nascimento'];
+    $cliente->telefone = $_POST['telefone'];
 
     // Exibir os dados 
     echo $cliente->exibirDados();

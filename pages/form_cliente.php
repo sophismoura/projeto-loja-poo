@@ -15,7 +15,6 @@
 <label>Data de nascimento</label>
 <input type="date" name="nascimento">
 
-
 <label>Telefone</label>
 <input type="tel" name="telefone">
 
@@ -34,9 +33,9 @@
 
 
 <select name="estado">
-<option>SP</option>
-<option>MG</option>
-<option>RJ</option>
+<option value="SP">SP</option>
+<option value="MG">MG</option>
+<option value="RJ">RJ</option>
 </select>
 
 
